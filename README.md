@@ -494,6 +494,7 @@ Nested command apps:
 * [S360](https://github.com/AiursoftWeb/S360): Check project dependencies against supply-chain policies.
 * [Kanban](https://github.com/AiursoftWeb/Kanban): Manage boards, columns, cards, and comments.
 * [DMS](https://github.com/AiursoftWeb/dms): Manage deployment operations through a CLI and join or run agents through nested commands.
+* [EmployeeCenter](https://github.com/AiursoftWeb/EmployeeCenter): Manage company entities, double-entry ledgers, contracts, assets, and employee workflows via nested commands.
 * [NetworkTest](https://github.com/AiursoftWeb/NetworkTest): Measure network connection quality.
 * [FileLock](https://github.com/AiursoftWeb/FileLock): Encrypt and decrypt files for secure storage.
 * [Voyager](https://github.com/AiursoftWeb/Voyager): Create projects from templates and list available templates.
